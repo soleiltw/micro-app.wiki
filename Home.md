@@ -10,6 +10,6 @@ Reminder: Check checkbox add python to Path
 2. [PyCharm: the Python IDE for professional developers](https://www.jetbrains.com/pycharm/)
 
 # Docker
-1. [Docker onboarding download desktop for your OS](https://hub.docker.com/?overlay=onboarding)  
+1. [Docker onboarding download desktop for your OS](https://docs.docker.com/docker-for-windows/install/)  
 Docker Desktop requires Windows 10 Pro/Enterprise (15063+) or Windows 10 Home (19018+)
 2. First, open a Mac terminal or Windows PowerShell and download a fun example. This repository contains everything you need to create your first container. New to git? Install it [here](https://help.github.com/en/articles/set-up-git).
