@@ -3,4 +3,4 @@ Welcome to the micro-app wiki!
 # Docker
 1. [Docker onboarding download desktop for your OS](https://hub.docker.com/?overlay=onboarding)  
 Docker Desktop requires Windows 10 Pro/Enterprise (15063+) or Windows 10 Home (19018+)
-2. New to git? Install it here.
+2. First, open a Mac terminal or Windows PowerShell and download a fun example. This repository contains everything you need to create your first container.New to git? Install it [here](https://help.github.com/en/articles/set-up-git).
