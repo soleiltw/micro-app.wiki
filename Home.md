@@ -3,6 +3,7 @@ Welcome to the micro-app wiki!
 # Python
 1. [Python download](https://www.python.org/downloads/)  
 Reminder: Check checkbox add python to Path
+2. [PyCharm: the Python IDE for professional developers](https://www.jetbrains.com/pycharm/)
 
 # Docker
 1. [Docker onboarding download desktop for your OS](https://hub.docker.com/?overlay=onboarding)  
