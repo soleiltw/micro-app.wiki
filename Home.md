@@ -9,6 +9,9 @@ Welcome to the micro-app wiki!
 Reminder: Check checkbox add python to Path
 2. [PyCharm: the Python IDE for professional developers](https://www.jetbrains.com/pycharm/)
 
+# MySQL
+* https://dev.mysql.com/downloads/workbench/
+
 # Docker
 1. [Docker onboarding download desktop for your OS](https://docs.docker.com/docker-for-windows/install/)  
 Docker Desktop requires Windows 10 Pro/Enterprise (15063+) or Windows 10 Home (19018+)
